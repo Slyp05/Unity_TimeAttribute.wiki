@@ -1,6 +1,6 @@
 # Description
 
-The TimeAttribute is an attribute useable on a float fields if you want it to represent a time in seconds.
+The TimeAttribute is an attribute useable on a float fields if you want it to represent a time in seconds.  
 It allow you to choose the time by frames count (a FixedUpdate frame), or select it with another unit than seconds.
 
 # Content
