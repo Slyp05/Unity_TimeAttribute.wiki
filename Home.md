@@ -11,11 +11,11 @@ It allow you to choose the time by frames count (a FixedUpdate frame), or select
 # How To Use
 
 Simply add the attribute to a serialized float field:
-![](https://imgur.com/NrfaLyy)
+![](http://imgur.com/NrfaLyy)
 You can optionally specify which unit to display in the inspector (seconds, minutes or hours), and wether the mode should default to frames count or time.
 
 This will give you this in the inspector:
-![](https://imgur.com/xxYdX9B)
+![](http://imgur.com/xxYdX9B)
 
 You can then use the float exactly like you would have without the attribute.
 Note that the value in your script will still be in seconds. The unit chosen is just for display.
